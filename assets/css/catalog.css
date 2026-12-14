@@ -1,0 +1,96 @@
+body.woocommerce ul.products.nvs-catalog-list {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.woocommerce ul.products.nvs-catalog-list > li.product:not(.product-category) {
+	display: grid;
+	grid-template-columns: minmax(0, 25%) minmax(0, 1fr);
+	align-items: start;
+	gap: clamp(16px, 3vw, 36px);
+	text-align: start;
+}
+
+.woocommerce ul.products.nvs-catalog-list > li.product.product-category {
+	text-align: start;
+}
+
+.woocommerce .nvs-catalog-list .product-category img {
+	width: min(25%, 240px);
+	margin-inline: 0;
+}
+
+.woocommerce .nvs-catalog-list .nvs-catalog-details {
+	grid-column: 2;
+	overflow-wrap: anywhere;
+}
+
+.woocommerce .products.nvs-catalog-list .nvs-catalog-details .woocommerce-loop-product__title {
+	margin-block: 0 8px;
+}
+
+.woocommerce .nvs-catalog-list .woocommerce-product-details__short-description {
+	margin-block: 0 16px;
+}
+
+.woocommerce .nvs-catalog-list .woocommerce-product-details__short-description > :last-child {
+	margin-block-end: 0;
+}
+
+.woocommerce .nvs-catalog-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 16px;
+}
+
+.woocommerce .nvs-catalog-read-more {
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+}
+
+.woocommerce .products.nvs-catalog-list .nvs-catalog-actions a {
+	position: static;
+	display: inline-block;
+	opacity: 1;
+	transform: none;
+	visibility: visible;
+	white-space: normal;
+	margin: 0;
+}
+
+@media (max-width: 560px) {
+	.woocommerce ul.products.nvs-catalog-list > li.product:not(.product-category) {
+		grid-template-columns: minmax(0, min(28%, 110px)) minmax(0, 1fr);
+		gap: 8px 14px;
+	}
+
+	.woocommerce .nvs-catalog-list .loop-product-thumbnail {
+		grid-area: 1 / 1 / 3 / 2;
+	}
+
+	.woocommerce .nvs-catalog-list .nvs-catalog-details {
+		display: contents;
+	}
+
+	.woocommerce .nvs-catalog-list .nvs-catalog-details > a {
+		grid-area: 1 / 2;
+		align-self: end;
+	}
+
+	.woocommerce .products.nvs-catalog-list .nvs-catalog-details .woocommerce-loop-product__title,
+	.woocommerce .nvs-catalog-list .nvs-catalog-details > .price {
+		margin: 0;
+	}
+
+	.woocommerce .nvs-catalog-list .nvs-catalog-details > .price {
+		grid-area: 2 / 2;
+	}
+
+	.woocommerce .nvs-catalog-list .nvs-catalog-details > :not(a):not(.price) {
+		grid-column: 1 / -1;
+	}
+
+	.woocommerce .nvs-catalog-list .woocommerce-product-details__short-description {
+		margin: 4px 0;
+	}
+}

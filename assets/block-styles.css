@@ -1,0 +1,27 @@
+/* Opt-in styles shared by the editor and frontend. */
+.wp-block-button.is-style-nvs-forge-rounded .wp-block-button__link {border-radius:8px;}
+.wp-block-button.is-style-nvs-forge-pill .wp-block-button__link {border-radius:999px;}
+.wp-block-button.is-style-nvs-forge-accent .wp-block-button__link:not(.has-background) {background:var(--nvs-style-nvs-brand-orange,#B54D00);color:var(--nvs-style-nvs-brand-white,#fff);}
+.wp-block-group.is-style-nvs-forge-card,.wp-block-group.is-style-nvs-forge-elevated-card {padding:1.5rem;border-radius:10px;}
+.wp-block-group.is-style-nvs-forge-card:not(.has-background),.wp-block-group.is-style-nvs-forge-elevated-card:not(.has-background) {background:var(--nvs-style-nvs-brand-light-gray,#F5F7F9);color:var(--nvs-style-nvs-brand-navy,#102536);}
+.wp-block-group.is-style-nvs-forge-elevated-card {box-shadow:0 5px 20px rgba(16,37,54,.12);}
+.wp-block-group.is-style-nvs-forge-bordered,.wp-block-details.is-style-nvs-forge-bordered {border:1px solid var(--nvs-style-nvs-brand-secondary-text-color,#607D8B);border-radius:8px;padding:1.25rem;}
+.wp-block-heading.is-style-nvs-forge-accent-underline {padding-bottom:.45em;border-bottom:3px solid var(--nvs-style-nvs-brand-teal,#007F83);}
+.wp-block-heading.is-style-nvs-forge-left-accent {border-inline-start:4px solid var(--nvs-style-nvs-brand-teal,#007F83);padding-inline-start:.65em;}
+.wp-block-quote.is-style-nvs-forge-modern {border:0;border-inline-start:4px solid var(--nvs-style-nvs-brand-teal,#007F83);padding:1rem 1.5rem;}
+.wp-block-quote.is-style-nvs-forge-highlighted {padding:1.5rem;border:0;border-radius:8px;}
+.wp-block-quote.is-style-nvs-forge-highlighted:not(.has-background) {background:#E0F2F1;color:var(--nvs-style-nvs-brand-navy,#102536);}
+.wp-block-table.is-style-nvs-forge-modern td,.wp-block-table.is-style-nvs-forge-modern th {border:0;border-bottom:1px solid var(--nvs-style-nvs-brand-secondary-text-color,#607D8B);padding:.8em;}
+.wp-block-table.is-style-nvs-forge-bordered td,.wp-block-table.is-style-nvs-forge-bordered th {border:1px solid var(--nvs-style-nvs-brand-secondary-text-color,#607D8B);padding:.65em;}
+.wp-block-table.is-style-nvs-forge-striped tbody tr:nth-child(odd) {background:rgba(96,125,139,.12);}
+.wp-block-image.is-style-nvs-forge-rounded img {border-radius:12px;}
+.wp-block-image.is-style-nvs-forge-shadow img {box-shadow:0 6px 22px rgba(16,37,54,.2);}
+.wp-block-separator.is-style-nvs-forge-accent {border:0;height:3px;background:var(--nvs-style-nvs-brand-teal,#007F83);opacity:1;}
+.wp-block-separator.is-style-nvs-forge-gradient {border:0;height:3px;background:linear-gradient(90deg,var(--nvs-style-nvs-brand-teal,#007F83),var(--nvs-style-nvs-brand-orange,#B54D00));opacity:1;}
+.wp-block-details.is-style-nvs-forge-card {padding:1.25rem;border-radius:8px;}
+.wp-block-details.is-style-nvs-forge-card:not(.has-background) {background:var(--nvs-style-nvs-brand-light-gray,#F5F7F9);color:var(--nvs-style-nvs-brand-navy,#102536);}
+.wp-block-details.is-style-nvs-forge-card summary,.wp-block-details.is-style-nvs-forge-bordered summary {font-weight:600;cursor:pointer;}
+ul.wp-block-list.is-style-nvs-forge-checkmark {list-style:none;padding-inline-start:1.5em;}
+ul.wp-block-list.is-style-nvs-forge-checkmark > li {position:relative;}
+ul.wp-block-list.is-style-nvs-forge-checkmark > li::before {content:"✓";position:absolute;inset-inline-start:-1.4em;color:var(--nvs-style-nvs-brand-teal,#007F83);}
+.wp-block-list.is-style-nvs-forge-accent-bullets > li::marker {color:var(--nvs-style-nvs-brand-teal,#007F83);}

@@ -1,0 +1,62 @@
+NVS Forge Learning — Copyright and Third-Party Notices
+Copyright 2026 NVS Forge. GPL-3.0-or-later. See LICENSE.
+
+== Upstream copyright ==
+
+Polestar WordPress Theme, Copyright 2017 Puro. Polestar is distributed under the terms of the GNU GPL.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program. If not, see http://www.gnu.org/copyleft/gpl.html.
+
+Polestar WordPress Theme is derived from [Underscores WordPress Theme](http://underscores.me/), Copyright 2012 Automattic. Underscores WordPress Theme is distributed under the terms of the GNU GPL.
+
+== Fonts and Icons ==
+
+The `polestar-icons` font family was created using IcoMoon and contains icons from Font Awesome.
+
+`/inc/template-tags.php` contains SVG icons created using IcoMoon and includes icons from Font Awesome.
+
+Font Awesome by Dave Gandy
+Font released under the SIL OFL 1.1, CSS released under the MIT License
+[Source](http://fontawesome.io)
+
+== Bundled Resources ==
+
+Customizer Library, Copyright Devin Price
+Licensed under GPL version 2 or later (GPL-2.0+), as declared in the bundled Customizer Library 1.3.0 source header.
+[Source](https://github.com/devinsays/customizer-library)
+
+FitVids, Copyright 2013, [Chris Coyier](http://css-tricks.com) and [Dave Rupert](http://daverupert.com)
+Released under the WTFPL license
+[Source](https://github.com/davatron5000/FitVids.js/)
+
+FlexSlider, Copyright 2012 WooThemes
+GPL-2.0-or-later; version 2.7.2.
+Source: https://github.com/woocommerce/FlexSlider/tree/2.7.2
+
+Normalize.css, Copyright Nicolas Gallagher and Jonathan Neal
+Released under the [MIT License](http://opensource.org/licenses/MIT)
+[Source](https://github.com/necolas/normalize.css/)
+
+Puro Extras, Copyright Puro 2017
+Released under [GPL version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
+[Source](https://github.com/purothemes/extras)
+
+Original theme: Polestar 1.11.0, Puro. Modified by NVS Forge.
+NVS Forge Polestar Essentials 1.0.0
+GPL-3.0-or-later. Adapted from Polestar Design Extensions 1.2.0, an independent fork of Puro Polestar Premium. Original license retained.
+
+== Additional bundled fonts ==
+
+Font Awesome 5 Free, version 5.15.4, Fonticons, Inc.
+Font copyright metadata: Copyright (c) Font Awesome.
+Fonts: SIL Open Font License 1.1; see assets/fontawesome/OFL.txt.
+Upstream CSS: MIT. Source: https://github.com/FortAwesome/Font-Awesome
+
+WooCommerce icon and star fonts are no longer bundled. When WooCommerce is active, its own local font assets are used.
+
+Font Awesome Free licensing: https://fontawesome.com/license/free
+Font files: SIL OFL 1.1; CSS: MIT; standalone SVG icons: CC BY 4.0 where applicable.

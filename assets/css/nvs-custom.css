@@ -1,0 +1,75 @@
+
+
+/* =Theme customization starts here
+-------------------------------------------------------------- */
+
+:root {
+    /* NVS Forge brand colors */
+    --nvs-navy: #102536;
+    --nvs-orange: #E66A00;
+    --nvs-gold: #FFB000;
+    --nvs-teal: #007F83;
+    --nvs-light-gray: #F5F7F9;
+    --nvs-white: #FFFFFF;
+}
+
+
+/* NVS Forge - Mobile Group Padding */
+@media (max-width: 767px) {
+    .entry-content .wp-block-group > .wp-block-group__inner-container {
+        padding-left: 15px;
+        padding-right: 15px;
+        box-sizing: border-box;
+    }
+}
+
+/* NVS Forge - Rounded Buttons */
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.wp-block-button__link {
+    border-radius: 10px;
+}
+
+/* NVS Forge - Gutenberg Tables */
+.entry-content figure.wp-block-table {
+    margin: 24px 0;
+    overflow-x: auto;
+}
+.entry-content figure.wp-block-table table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #E5E5E5;
+}
+.entry-content figure.wp-block-table thead {
+    background-color: var(--nvs-light-gray);
+}
+.entry-content figure.wp-block-table th {
+    color: var(--nvs-navy);
+    font-weight: 600;
+    text-align: left;
+    padding: 20px;
+    border: 0;
+    border-bottom: 1px solid #E5E5E5;
+}
+.entry-content figure.wp-block-table td {
+    padding: 20px;
+    text-align: left;
+    vertical-align: middle;
+    border: 0;
+    border-bottom: 1px solid #E5E5E5;
+}
+.entry-content figure.wp-block-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+@media (max-width: 767px) {
+    .entry-content figure.wp-block-table th,
+    .entry-content figure.wp-block-table td {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+/* Keyboard focus: dual contrast ring. */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible { outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 4px #102536; }
